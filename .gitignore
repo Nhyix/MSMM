@@ -1,0 +1,29 @@
+# ==============================================================================
+# MAHOU SHOUJO MADOKA MAGICA // SUITE - .gitignore
+# ==============================================================================
+
+# Sistema operativo
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDEs y editores
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Archivos de respaldo y temporales
+*.tmp
+*.bak
+*.swp
+*.log
+
+# Entornos y credenciales locales
+.env
+.env.local
+
+# Assets personalizados muy pesados (se conservan las carpetas con .gitkeep)
+# Descomenta la siguiente línea si deseas ignorar los archivos subidos localmente:
+# /madoka_rpg/assets/custom/*/*
+# !/madoka_rpg/assets/custom/*/.gitkeep

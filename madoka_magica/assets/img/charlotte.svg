@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+    <defs>
+        <radialGradient id="bgGrad" cx="50%" cy="45%" r="75%">
+            <stop offset="0%" stop-color="#db2777" stop-opacity="0.8"/>
+            <stop offset="55%" stop-color="#4a0d36" stop-opacity="0.95"/>
+            <stop offset="100%" stop-color="#140417" stop-opacity="1"/>
+        </radialGradient>
+    </defs>
+    <rect width="800" height="500" fill="url(#bgGrad)"/>
+    <circle cx="400" cy="255" r="190" fill="none" stroke="#fbbf24" stroke-width="2" opacity="0.4" stroke-dasharray="10 8"/>
+    <circle cx="400" cy="255" r="155" fill="none" stroke="#f472b6" stroke-width="2" opacity="0.5"/>
+    
+            <!-- Polka Dot Candy Labyrinth & Serpentine Jaws -->
+            <circle cx="220" cy="160" r="42" fill="#f472b6" opacity="0.7"/>
+            <circle cx="580" cy="170" r="50" fill="#fbbf24" opacity="0.7"/>
+            <circle cx="200" cy="340" r="35" fill="#fbbf24" opacity="0.65"/>
+            <circle cx="600" cy="340" r="38" fill="#f472b6" opacity="0.65"/>
+            <circle cx="400" cy="255" r="95" fill="#fff1f2" stroke="#db2777" stroke-width="6"/>
+            <circle cx="365" cy="235" r="14" fill="#be123c"/>
+            <circle cx="435" cy="235" r="14" fill="#be123c"/>
+            <path d="M335 280 Q400 335 465 280 Z" fill="#1e051e" stroke="#be123c" stroke-width="3"/>
+            <polygon points="355,282 370,305 385,282 400,308 415,282 430,305 445,282" fill="#ffffff"/>
+        
+    <text x="400" y="45" text-anchor="middle" fill="#f472b6" opacity="0.65" font-family="serif" font-size="14" letter-spacing="8">✦ CHARLOTTE ✦</text>
+    <rect x="180" y="425" width="440" height="52" rx="8" fill="rgba(8, 3, 14, 0.88)" stroke="#fbbf24" stroke-width="1.5"/>
+    <text x="400" y="449" text-anchor="middle" fill="#ffffff" font-family="Cinzel, Georgia, serif" font-weight="bold" font-size="17" letter-spacing="3">CHARLOTTE</text>
+    <text x="400" y="468" text-anchor="middle" fill="#fbbf24" font-family="monospace" font-size="11" letter-spacing="2.5">DESSERT WITCH // LABYRINTH</text>
+</svg>

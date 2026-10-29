@@ -1,0 +1,97 @@
+================================================================================
+  MADOKA MAGICA: CRÓNICAS DEL LABERINTO — GUÍA DE RECURSOS PERSONALIZADOS (ASSETS)
+================================================================================
+
+Puedes personalizar todos los recursos visuales y auditivos del juego de dos formas:
+
+1) DIRECTAMENTE DESDE EL JUEGO (Recomendado):
+   - Ve al Menú Principal (o Menú de Campo) -> "Gestor de Recursos (Assets)".
+   - Selecciona la categoría (Personajes, Enemigos, Fondos, Música BGM, Efectos SFX).
+   - Arrastra y suelta tu archivo o pulsa "Cargar" en la ranura que quieras cambiar.
+   - ¡El cambio se aplica de inmediato sin reiniciar el servidor!
+
+2) COLOCANDO LOS ARCHIVOS MANUALMENTE:
+   - Solo copia tus archivos en la subcarpeta correspondiente con el nombre de ranura indicado:
+
+ESTRUCTURA DE CARPETAS:
+  assets/custom/
+  ├── sprites/      (Imágenes PNG/WEBP/JPG/GIF con transparencia recomendada)
+  ├── backgrounds/  (Imágenes JPG/PNG/WEBP panorámicas recomendadas 1920x1080 o 1280x720)
+  └── audio/        (Archivos MP3/OGG/WAV/M4A)
+
+--------------------------------------------------------------------------------
+LISTA DE RANURAS Y NOMBRES DE ARCHIVOS SOPORTADOS:
+--------------------------------------------------------------------------------
+
+1. RETRATOS DE DIÁLOGO Y MENÚ (sprites/):
+   - portrait_madoka.png
+   - portrait_homura.png
+   - portrait_mami.png
+   - portrait_sayaka.png
+   - portrait_kyoko.png
+   - portrait_nagisa.png
+   - portrait_kyubey.png
+
+2. BATTLERS DE ALIADAS (sprites/):
+   - battler_madoka.png
+   - battler_homura.png
+   - battler_mami.png
+   - battler_sayaka.png
+   - battler_kyoko.png
+   - battler_nagisa.png
+
+3. BRUJAS Y JEFES (sprites/):
+   - boss_gertrud.png       (Gertrud - Acto I)
+   - boss_charlotte.png     (Charlotte - Acto II)
+   - boss_elly.png          (Kirsten/Elly - Acto III)
+   - boss_elsa.png          (Elsa Maria - Acto IV)
+   - boss_oktavia.png       (Oktavia von Seckendorff - Acto V)
+   - boss_walpurgis.png     (Walpurgisnacht - Acto Final)
+
+4. FAMILIARES / ENEMIGOS MENORES (sprites/):
+   - familiar_rose.png
+   - familiar_pyotr.png
+   - familiar_daniyyel.png
+   - familiar_sebastian.png
+   - familiar_holger.png
+   - familiar_clara.png
+
+5. FONDOS DE ESCENARIO Y COMBATE (backgrounds/):
+   - bg_title.jpg           (Pantalla de Título)
+   - bg_hub.jpg             (Ciudad de Mitakihara)
+   - bg_field_act1.jpg      (Laberinto de las Rosas)
+   - bg_field_act2.jpg      (Laberinto de Dulces)
+   - bg_field_act3.jpg      (Laberinto de Sombras)
+   - bg_field_act4.jpg      (Catedral de Cristal)
+   - bg_field_act5.jpg      (Océano de Concierto)
+   - bg_field_act6.jpg      (Cielo del Apocalipsis)
+   - bg_battle_act1.jpg     (Combate Acto I)
+   - bg_battle_act2.jpg     (Combate Acto II)
+   - bg_battle_act3.jpg     (Combate Acto III)
+   - bg_battle_act4.jpg     (Combate Acto IV)
+   - bg_battle_act5.jpg     (Combate Acto V)
+   - bg_battle_act6.jpg     (Combate Walpurgisnacht)
+   - bg_boss_walpurgis.jpg  (Combate Final)
+
+6. MÚSICA (BGM) (audio/):
+   - bgm_title.mp3          (Tema de título)
+   - bgm_hub.mp3            (Tema pacífico de la ciudad)
+   - bgm_field.mp3          (Exploración de laberintos)
+   - bgm_battle.mp3         (Combate contra familiares)
+   - bgm_boss.mp3           (Combate contra brujas)
+   - bgm_walpurgis.mp3      (Combate decisivo Walpurgis)
+   - bgm_victory.mp3        (Fanfarria de victoria)
+
+7. EFECTOS DE SONIDO (SFX) (audio/):
+   - sfx_cursor.mp3         (Movimiento de cursor)
+   - sfx_confirm.mp3        (Confirmación / Elegir)
+   - sfx_cancel.mp3         (Retroceder / Cancelar)
+   - sfx_attack.mp3         (Golpe físico)
+   - sfx_magic.mp3          (Lanzamiento de magia)
+   - sfx_limit.mp3          (Activación de Doppel / Límite)
+   - sfx_heal.mp3           (Recuperación de HP)
+   - sfx_levelup.mp3        (Subida de nivel)
+
+* NOTA: Si una ranura de audio o imagen no tiene archivo personalizado, el juego 
+  utiliza automáticamente sus sprites integrados y el sintetizador procedural 
+  Web Audio API (música y efectos estilo chiptune / SNES JRPG).

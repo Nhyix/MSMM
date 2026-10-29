@@ -1,0 +1,13 @@
+#!/bin/sh
+# Hook de pre-commit de Git para actualizar el progreso automáticamente
+echo "🔮 [Madoka Tracker] Verificando tareas y calculando progreso..."
+
+if command -v node >/dev/null 2>&1; then
+    node scripts/update_progress.js
+elif command -v php >/dev/null 2>&1; then
+    php scripts/update_progress.php
+fi
+
+git add README.md
+echo "✨ [Madoka Tracker] Progreso actualizado y añadido al commit."
+exit 0

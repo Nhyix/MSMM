@@ -1,0 +1,50 @@
+name: 📊 Monitor de Progreso Automático
+
+on:
+  push:
+    paths:
+      - 'README.md'
+      - 'scripts/update_progress.js'
+    branches:
+      - main
+  pull_request:
+    paths:
+      - 'README.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  track-progress:
+    name: 📈 Calcular y Actualizar Dashboard
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 📥 Clonar Repositorio
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: ⚙️ Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 🧮 Ejecutar Monitor de Progreso
+        run: node scripts/update_progress.js
+
+      - name: 📤 Auto-Commit de Dashboard Actualizado
+        if: github.event_name == 'push'
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "Madoka Karma Bot [GitHub Action]"
+          if ! git diff --quiet README.md; then
+            echo "✨ Se detectaron cambios en las tareas. Actualizando README..."
+            git add README.md
+            git commit -m "chore(tracker): actualizar dashboard de progreso dinámico [skip ci]"
+            git push
+          else
+            echo "👌 El dashboard de progreso ya se encuentra actualizado."
+          fi

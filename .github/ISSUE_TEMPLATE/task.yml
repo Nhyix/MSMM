@@ -1,0 +1,44 @@
+name: 📌 Nueva Tarea / Hito
+description: Proponer o asignar una nueva tarea del roadmap colaborativo
+title: "[TASK]: "
+labels: ["enhancement", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### 🔮 Mahou Shoujo Madoka Magica // Suite
+        Utiliza esta plantilla para asignar o desglosar una tarea del Roadmap.
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Fase / Épica del Proyecto
+      description: Selecciona a qué fase pertenece esta actividad.
+      options:
+        - "Fase 1: Arquitectura Base & Modelado SQL"
+        - "Fase 2: Motor MVC PHP & Rutas Seguras"
+        - "Fase 3: Autenticación, Roles & Paletas Dinámicas"
+        - "Fase 4: Frontend Gótico, SVG & Animaciones Paper-Cutout"
+        - "Fase 5: Motor de Audio Procedural (Web Audio API)"
+        - "Fase 6: Motor JRPG Estilo Final Fantasy (ATB & Field)"
+        - "Fase 7: Gestor de Assets & Carga Dinámica"
+        - "Fase 8: QA, Seguridad, Documentación & Despliegue"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Descripción de la Tarea
+      description: Explica qué debe construirse o implementarse.
+      placeholder: "Ej: Implementar la barra ATB con CSS y temporizadores de requestAnimationFrame..."
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance_criteria
+    attributes:
+      label: Criterios de Aceptación
+      description: Lista las condiciones para considerar esta tarea como completada.
+      value: |
+        - [ ] El código pasa la validación de sintaxis sin errores.
+        - [ ] No utiliza librerías externas pesadas ni herramientas de IA.
+        - [ ] Se probó en entorno local XAMPP (Apache + MySQL).
+        - [ ] Se marcó la casilla correspondiente en el README.md.
