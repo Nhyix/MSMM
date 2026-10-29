@@ -1,0 +1,6 @@
+================================================================================
+  CARPETA DE RECURSOS VECTORIALES E IMÁGENES (CÓDICE)
+================================================================================
+Coloca aquí los archivos SVG o PNG para los personajes y las brujas:
+- madoka.svg, homura.svg, mami.svg, sayaka.svg, kyoko.svg, nagisa.svg, kyubey.svg
+- gertrud.svg, charlotte.svg, oktavia.svg, walpurgis.svg, etc.

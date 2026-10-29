@@ -66,9 +66,10 @@ $currentPhase = null;
 $inTaskSection = false;
 
 foreach ($lines as $line) {
-    foreach ($phases as $p) {
-        if (str_contains($line, "### " . $p['name']) || str_contains($line, "#### " . $p['name'])) {
-            $currentPhase = $p['id'];
+    for ($i = 0; $i < count($phases); $i++) {
+        $num = $i + 1;
+        if (preg_match('/^#{2,4}\s+Fase\s+' . $num . '[:\s]/i', $line)) {
+            $currentPhase = $phases[$i]['id'];
             $inTaskSection = true;
             break;
         }

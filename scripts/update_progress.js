@@ -66,16 +66,17 @@ PHASES.forEach(p => {
 let inTaskSection = false;
 
 lines.forEach(line => {
-    // Detectar encabezado de fase
-    for (const p of PHASES) {
-        if (line.includes(`### ${p.name}`) || line.includes(`#### ${p.name}`)) {
-            currentPhase = p.id;
+    // Detectar encabezado de fase por número (Fase 1, Fase 2, etc.)
+    for (let i = 0; i < PHASES.length; i++) {
+        const num = i + 1;
+        if (new RegExp(`^#{2,4}\\s+Fase\\s+${num}[:\\s]`, 'i').test(line)) {
+            currentPhase = PHASES[i].id;
             inTaskSection = true;
             break;
         }
     }
 
-    if (inTaskSection && line.startsWith('## ') && !line.includes('Fase')) {
+    if (inTaskSection && /^##\s+[^F]/.test(line) && !line.includes('Fase')) {
         inTaskSection = false;
         currentPhase = null;
     }
