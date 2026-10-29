@@ -72,7 +72,7 @@ El ecosistema se divide en dos módulos de trabajo:
 
 ### Fase 1: Arquitectura Base & Modelado SQL
 - [x] **[SQL-01]** Diseñar esquema relacional para el Códice (`users`, `characters`, `witches`, `sessions`, `contracts`).
-- [ ] **[SQL-02]** Diseñar esquema relacional del RPG (`rpg_profiles`, `rpg_inventory`, `rpg_save_states`, `rpg_achievements`).
+- [x] **[SQL-02]** Diseñar esquema relacional del RPG (`rpg_profiles`, `rpg_inventory`, `rpg_save_states`, `rpg_achievements`).
 - [ ] **[SQL-03]** Implementar restricciones de clave foránea e índices de optimización para consultas de laberintos.
 - [ ] **[SQL-04]** Crear scripts de semillas (*seeders*) con los datos canónicos de las 6 chicas mágicas y las brujas.
 - [ ] **[SQL-05]** Crear script maestro de inicialización unificada (`database/init_all_databases.sql`).
