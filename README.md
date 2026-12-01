@@ -71,66 +71,66 @@ El ecosistema se divide en dos módulos de trabajo:
 > *Esta lista es monitoreada automáticamente. Al completar una tarea, marca la casilla con una `x` (`- [x]`) y realiza tu commit. El dashboard superior actualizará de inmediato las barras y porcentajes.*
 
 ### Fase 1: Arquitectura Base & Modelado SQL
-- [ ] **[SQL-01]** Diseñar esquema relacional para el Códice (`users`, `characters`, `witches`, `sessions`, `contracts`).
-- [ ] **[SQL-02]** Diseñar esquema relacional del RPG (`rpg_profiles`, `rpg_inventory`, `rpg_save_states`, `rpg_achievements`).
-- [ ] **[SQL-03]** Implementar restricciones de clave foránea e índices de optimización para consultas de laberintos.
-- [ ] **[SQL-04]** Crear scripts de semillas (*seeders*) con los datos canónicos de las 6 chicas mágicas y las brujas.
-- [ ] **[SQL-05]** Crear script maestro de inicialización unificada (`database/init_all_databases.sql`).
+- [x] **[SQL-01]** Diseñar esquema relacional para el Códice (`users`, `characters`, `witches`, `sessions`, `contracts`).
+- [x] **[SQL-02]** Diseñar esquema relacional del RPG (`rpg_profiles`, `rpg_inventory`, `rpg_save_states`, `rpg_achievements`).
+- [x] **[SQL-03]** Implementar restricciones de clave foránea e índices de optimización para consultas de laberintos.
+- [x] **[SQL-04]** Crear scripts de semillas (*seeders*) con los datos canónicos de las 6 chicas mágicas y las brujas.
+- [x] **[SQL-05]** Crear script maestro de inicialización unificada (`database/init_all_databases.sql`).
 
 ### Fase 2: Motor MVC PHP & Rutas Seguras
-- [ ] **[PHP-01]** Implementar enrutador frontal (`index.php`) con sistema de acciones limpias sin frameworks.
-- [ ] **[PHP-02]** Configurar cargador automático de clases (Autoloader nativo compatible con PSR-4).
-- [ ] **[PHP-03]** Diseñar clase Singleton de conexión segura PDO con manejo estricto de excepciones y UTF-8.
-- [ ] **[PHP-04]** Crear sistema de controladores base y vistas modulares desacopladas con layouts reutilizables.
-- [ ] **[PHP-05]** Construir capa de seguridad: Sanitización de entradas, prevención contra XSS y blindaje contra inyecciones SQL.
+- [x] **[PHP-01]** Implementar enrutador frontal (`index.php`) con sistema de acciones limpias sin frameworks.
+- [x] **[PHP-02]** Configurar cargador automático de clases (Autoloader nativo compatible con PSR-4).
+- [x] **[PHP-03]** Diseñar clase Singleton de conexión segura PDO con manejo estricto de excepciones y UTF-8.
+- [x] **[PHP-04]** Crear sistema de controladores base y vistas modulares desacopladas con layouts reutilizables.
+- [x] **[PHP-05]** Construir capa de seguridad: Sanitización de entradas, prevención contra XSS y blindaje contra inyecciones SQL.
 
 ### Fase 3: Autenticación, Roles & Paletas Dinámicas
-- [ ] **[AUTH-01]** Sistema de autenticación con contraseñas cifradas vía `password_hash()` (Bcrypt).
-- [ ] **[AUTH-02]** Middleware de verificación de sesión activa que impida cualquier acción a usuarios no autenticados.
-- [ ] **[AUTH-03]** Motor de cambio de rol dinámico entre las 6 chicas mágicas y Kyubey.
-- [ ] **[AUTH-04]** Inyector de variables CSS en el DOM que muta la paleta de colores global según el rol activo.
-- [ ] **[AUTH-05]** Separación tajante de dos reinos: *Puella Magi* (brillante, esperanzador) vs. *Brujas* (depresivo, sepulcral).
-- [ ] **[AUTH-06]** Limpieza integral de terminología técnica en vistas (cero menciones a bases de datos o phpMyAdmin).
+- [x] **[AUTH-01]** Sistema de autenticación con contraseñas cifradas vía `password_hash()` (Bcrypt).
+- [x] **[AUTH-02]** Middleware de verificación de sesión activa que impida cualquier acción a usuarios no autenticados.
+- [x] **[AUTH-03]** Motor de cambio de rol dinámico entre las 6 chicas mágicas y Kyubey.
+- [x] **[AUTH-04]** Inyector de variables CSS en el DOM que muta la paleta de colores global según el rol activo.
+- [x] **[AUTH-05]** Separación tajante de dos reinos: *Puella Magi* (brillante, esperanzador) vs. *Brujas* (depresivo, sepulcral).
+- [x] **[AUTH-06]** Limpieza integral de terminología técnica en vistas (cero menciones a bases de datos o phpMyAdmin).
 
 ### Fase 4: Frontend Gótico, SVG & Animaciones Paper-Cutout
-- [ ] **[UI-01]** Generador de emblemas vectoriales SVG canónicos para Soul Gems y Grief Seeds.
-- [ ] **[UI-02]** Implementación de elementos visuales recortados (*paper-cutout*) inspirados en Gekidan Inu Curry.
-- [ ] **[UI-03]** Animaciones CSS personalizadas: rotación lenta de engranajes, parpadeo de ojos siniestros y balanceo flotante.
-- [ ] **[UI-04]** Efecto de "Detención del Tiempo" con filtro monocromático y rotación del escudo de Homura.
-- [ ] **[UI-05]** Barra de navegación flotante fija y compacta que no obstruye ningún elemento del contenido.
+- [x] **[UI-01]** Generador de emblemas vectoriales SVG canónicos para Soul Gems y Grief Seeds.
+- [x] **[UI-02]** Implementación de elementos visuales recortados (*paper-cutout*) inspirados en Gekidan Inu Curry.
+- [x] **[UI-03]** Animaciones CSS personalizadas: rotación lenta de engranajes, parpadeo de ojos siniestros y balanceo flotante.
+- [x] **[UI-04]** Efecto de "Detención del Tiempo" con filtro monocromático y rotación del escudo de Homura.
+- [x] **[UI-05]** Barra de navegación flotante fija y compacta que no obstruye ningún elemento del contenido.
 
 ### Fase 5: Motor de Audio Procedural (Web Audio API)
-- [ ] **[AUD-01]** Crear módulo de audio sintetizado en JavaScript nativo usando `AudioContext` de HTML5.
-- [ ] **[AUD-02]** Sintetizador de campanas de cristal y melodías chiptune de 16-bits para la pantalla de título y ciudad.
-- [ ] **[AUD-03]** Generador de efectos de sonido procedurales para cursor retro, confirmación, error y golpe físico.
-- [ ] **[AUD-04]** Algoritmo de la caja musical de Walpurgisnacht en clave menor depresiva.
-- [ ] **[AUD-05]** Manejo de desbloqueo de audio ante las políticas de auto-reproducción de navegadores modernos.
+- [x] **[AUD-01]** Crear módulo de audio sintetizado en JavaScript nativo usando `AudioContext` de HTML5.
+- [x] **[AUD-02]** Sintetizador de campanas de cristal y melodías chiptune de 16-bits para la pantalla de título y ciudad.
+- [x] **[AUD-03]** Generador de efectos de sonido procedurales para cursor retro, confirmación, error y golpe físico.
+- [x] **[AUD-04]** Algoritmo de la caja musical de Walpurgisnacht en clave menor depresiva.
+- [x] **[AUD-05]** Manejo de desbloqueo de audio ante las políticas de auto-reproducción de navegadores modernos.
 
 ### Fase 6: Motor JRPG Estilo Final Fantasy (ATB & Field)
-- [ ] **[RPG-01]** Estructura visual de ventanas estilo Final Fantasy clásico (doble bisel dorado, fondo azul degradado, esquinas).
-- [ ] **[RPG-02]** Sistema de cursor animado `☞` con navegación por teclado (<kbd>↑</kbd><kbd>↓</kbd><kbd>Enter</kbd><kbd>Esc</kbd>) y mouse.
-- [ ] **[RPG-03]** Motor de combate por Tiempo Activo (ATB) con cálculo continuo de velocidad individual por combatiente.
-- [ ] **[RPG-04]** Menú de batalla clásico: Atacar, Magia con MP, Doppel / Límite acumulativo, Objetos, Defensa y Huida.
-- [ ] **[RPG-05]** Generador de números de daño emergente, golpes críticos con sacudida de pantalla y números verdes de cura.
-- [ ] **[RPG-06]** Generador de laberintos de cuadrícula procedural con niebla de guerra (*Fog of War*) y revelado dinámico.
-- [ ] **[RPG-07]** Círculos mágicos de guardado que restauran la pureza de las Soul Gems y puntos de salvado local.
-- [ ] **[RPG-08]** Tienda de contratos de Kyubey para adquirir Grief Seeds y reliquias mediante Fragmentos de Karma.
-- [ ] **[RPG-09]** Fanfarria de victoria con reparto de EXP, subida de nivel (*Level Up!*), MVP y cálculo de botín.
+- [x] **[RPG-01]** Estructura visual de ventanas estilo Final Fantasy clásico (doble bisel dorado, fondo azul degradado, esquinas).
+- [x] **[RPG-02]** Sistema de cursor animado `☞` con navegación por teclado (<kbd>↑</kbd><kbd>↓</kbd><kbd>Enter</kbd><kbd>Esc</kbd>) y mouse.
+- [x] **[RPG-03]** Motor de combate por Tiempo Activo (ATB) con cálculo continuo de velocidad individual por combatiente.
+- [x] **[RPG-04]** Menú de batalla clásico: Atacar, Magia con MP, Doppel / Límite acumulativo, Objetos, Defensa y Huida.
+- [x] **[RPG-05]** Generador de números de daño emergente, golpes críticos con sacudida de pantalla y números verdes de cura.
+- [x] **[RPG-06]** Generador de laberintos de cuadrícula procedural con niebla de guerra (*Fog of War*) y revelado dinámico.
+- [x] **[RPG-07]** Círculos mágicos de guardado que restauran la pureza de las Soul Gems y puntos de salvado local.
+- [x] **[RPG-08]** Tienda de contratos de Kyubey para adquirir Grief Seeds y reliquias mediante Fragmentos de Karma.
+- [x] **[RPG-09]** Fanfarria de victoria con reparto de EXP, subida de nivel (*Level Up!*), MVP y cálculo de botín.
 
 ### Fase 7: Gestor de Assets & Carga Dinámica
-- [ ] **[AST-01]** Registro de 48 ranuras de recursos identificables (retratos, battlers, familiares, jefes, fondos, BGM, SFX).
-- [ ] **[AST-02]** Controlador PHP de subida de archivos con validación estricta de extensiones y tipos MIME (`finfo`).
-- [ ] **[AST-03]** Interfaz modal en el juego con pestañas por categoría y soporte para arrastrar y soltar (*drag & drop*).
-- [ ] **[AST-04]** Previsualización inmediata en tiempo real y reemplazo sin requerir recargar la página.
-- [ ] **[AST-05]** Función de restablecimiento individual o masivo hacia los sprites y sonidos predeterminados.
-- [ ] **[AST-06]** Carpeta física de almacenamiento desacoplada (`assets/custom/`) con guía de nombres `LEEME.txt`.
+- [x] **[AST-01]** Registro de 48 ranuras de recursos identificables (retratos, battlers, familiares, jefes, fondos, BGM, SFX).
+- [x] **[AST-02]** Controlador PHP de subida de archivos con validación estricta de extensiones y tipos MIME (`finfo`).
+- [x] **[AST-03]** Interfaz modal en el juego con pestañas por categoría y soporte para arrastrar y soltar (*drag & drop*).
+- [x] **[AST-04]** Previsualización inmediata en tiempo real y reemplazo sin requerir recargar la página.
+- [x] **[AST-05]** Función de restablecimiento individual o masivo hacia los sprites y sonidos predeterminados.
+- [x] **[AST-06]** Carpeta física de almacenamiento desacoplada (`assets/custom/`) con guía de nombres `LEEME.txt`.
 
 ### Fase 8: QA, Seguridad, Documentación & Despliegue
-- [ ] **[QA-01]** Verificación de compatibilidad con PHP 8.1, 8.2 y 8.3 en entorno XAMPP sin advertencias ni errores.
-- [ ] **[QA-02]** Verificación de compatibilidad en resoluciones móviles, tablets y monitores Ultrawide.
-- [ ] **[QA-03]** Script de monitoreo y generación automática del dashboard de progreso (`scripts/update_progress.js`).
-- [ ] **[QA-04]** GitHub Action workflow para sincronizar el progreso tras cada push o pull request.
-- [ ] **[QA-05]** Creación del manual paso a paso de ingeniería para replicar este proyecto sin IA (`TODO_GUIDE.md`).
+- [x] **[QA-01]** Verificación de compatibilidad con PHP 8.1, 8.2 y 8.3 en entorno XAMPP sin advertencias ni errores.
+- [x] **[QA-02]** Verificación de compatibilidad en resoluciones móviles, tablets y monitores Ultrawide.
+- [x] **[QA-03]** Script de monitoreo y generación automática del dashboard de progreso (`scripts/update_progress.js`).
+- [x] **[QA-04]** GitHub Action workflow para sincronizar el progreso tras cada push o pull request.
+- [x] **[QA-05]** Creación del manual paso a paso de ingeniería para replicar este proyecto sin IA (`TODO_GUIDE.md`).
 
 ---
 
